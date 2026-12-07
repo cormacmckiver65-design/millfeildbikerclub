@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Meta Tags -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contact our classic motorcycle club, ask about membership or enquire about hiring a classic motorcycle.">
+
+    <!-- Stylesheet -->
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <title>Contact Us | Classic Motorcycle Club</title>
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="navbar">
+            <!-- Navigation -->
+
+            <nav class="menu" id="navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About</a>
+
+                <a href="new events.html">New Events</a>
+
+                <a href="services.html">Services</a>
+
+                <a href="merchandice.html">Merchandise</a>
+
+                <a href="contact Us.html" aria-current="page">Contact Us</a>
+
+            </nav>
+
+
+            <!-- Mobile Hamburger -->
+
+            <button class="hamburger"
+                    onclick="toggleMenu()"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="navigation"
+                    type="button">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- CONTACT US MAIN CONTENT -->
+
+    <main class="contact-main">
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="contact-intro">
+
+            <h1>Contact Our Motorcycle Club</h1>
+
+            <p>
+                We would love to hear from you!
+
+                Whether you are interested in joining our
+                classic motorcycle club, attending an event,
+                asking about our services or hiring a motorcycle,
+                please get in touch.
+            </p>
+
+            <img src="photos/bike5.png"
+                 alt="Classic motorcycle at a club event"
+                 class="contact-banner">
+
+        </section>
+
+
+
+        <!-- CONTACT DETAILS -->
+
+        <section class="contact-section">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                You can contact us using the details below.
+                We will be happy to answer your questions
+                and provide further information.
+            </p>
+
+
+            <div class="contact-details-container">
+
+
+                <!-- Email -->
+
+                <div class="contact-detail-box">
+
+                    <h3>Email</h3>
+
+                    <p>
+                        Add your club email address here.
+                    </p>
+
+                </div>
+
+
+                <!-- Telephone -->
+
+                <div class="contact-detail-box">
+
+                    <h3>Telephone</h3>
+
+                    <p>
+                        Add your club telephone number here.
+                    </p>
+
+                </div>
+
+
+                <!-- Location -->
+
+                <div class="contact-detail-box">
+
+                    <h3>Club Location</h3>
+
+                    <p>
+                        Add your club address or meeting location here.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- CONTACT FORM -->
+
+        <section class="contact-section">
+
+            <h2>Send Us a Message</h2>
+
+            <p>
+                Complete the form below if you have a question
+                or would like more information about the club.
+            </p>
+
+
+            <form class="contact-form" action="#" method="post">
+
+
+                <label for="contact-name">Your Name</label>
+
+                <input type="text"
+                       id="contact-name"
+                       name="name"
+                       placeholder="Enter your name"
+                       required>
+
+
+                <label for="contact-email">Email Address</label>
+
+                <input type="email"
+                       id="contact-email"
+                       name="email"
+                       placeholder="Enter your email address"
+                       required>
+
+
+                <label for="contact-subject">Subject</label>
+
+                <select id="contact-subject" name="subject" required>
+
+                    <option value="">Choose a subject</option>
+
+                    <option value="membership">Club Membership</option>
+
+                    <option value="events">Events and Meetings</option>
+
+                    <option value="motorcycle-services">Motorcycle Services</option>
+
+                    <option value="motorcycle-hire">Motorcycle Hire</option>
+
+                    <option value="merchandise">Merchandise</option>
+
+                    <option value="other">Other Enquiry</option>
+
+                </select>
+
+
+                <label for="contact-message">Your Message</label>
+
+                <textarea id="contact-message"
+                          name="message"
+                          rows="6"
+                          placeholder="Write your message here..."
+                          required></textarea>
+
+
+                <button type="submit" class="contact-submit-button">
+                    Send Message
+                </button>
+
+
+            </form>
+
+        </section>
+
+
+
+        <!-- CLASSIC MOTORCYCLE HIRE -->
+
+        <section class="contact-section">
+
+            <h2>Classic Motorcycle Hire</h2>
+
+            <p>
+                Interested in experiencing a classic motorcycle?
+
+                Use the enquiry form below to tell us what
+                you are looking for. You can ask about available
+                motorcycles, hire dates and prices.
+            </p>
+
+
+            <div class="hire-container">
+
+
+                <!-- Motorcycle Hire Information -->
+
+                <div class="hire-information">
+
+                    <img src="photos/bike1.png"
+                         alt="Classic motorcycle available for hire">
+
+                    <h3>Experience a Classic Motorcycle</h3>
+
+                    <p>
+                        Whether you are interested in a short ride,
+                        a special occasion or simply experiencing
+                        a classic motorcycle, get in touch to discuss
+                        possible hire options.
+                    </p>
+
+                    <p>
+                        Availability, hire conditions and prices
+                        can be discussed when you contact us.
+                    </p>
+
+                </div>
+
+
+
+                <!-- Motorcycle Hire Enquiry Form -->
+
+                <div class="hire-form-container">
+
+                    <h3>Motorcycle Hire Enquiry</h3>
+
+                    <form class="contact-form"
+                          action="#"
+                          method="post">
+
+
+                        <label for="hire-name">Your Name</label>
+
+                        <input type="text"
+                               id="hire-name"
+                               name="hire-name"
+                               placeholder="Enter your name"
+                               required>
+
+
+                        <label for="hire-email">Email Address</label>
+
+                        <input type="email"
+                               id="hire-email"
+                               name="hire-email"
+                               placeholder="Enter your email"
+                               required>
+
+
+                        <label for="hire-motorcycle">Motorcycle Interested In</label>
+
+                        <select id="hire-motorcycle"
+                                name="motorcycle"
+                                required>
+
+                            <option value="">Choose a motorcycle</option>
+
+                            <option value="classic-british">Classic British Motorcycle</option>
+
+                            <option value="classic-japanese">Classic Japanese Motorcycle</option>
+
+                            <option value="classic-european">Classic European Motorcycle</option>
+
+                            <option value="not-sure">Not Sure Yet</option>
+
+                        </select>
+
+
+                        <label for="hire-date">Preferred Hire Date</label>
+
+                        <input type="date"
+                               id="hire-date"
+                               name="hire-date">
+
+
+                        <label for="hire-message">Additional Information</label>
+
+                        <textarea id="hire-message"
+                                  name="hire-message"
+                                  rows="5"
+                                  placeholder="Tell us about the hire you are interested in..."></textarea>
+
+
+                        <button type="submit" class="contact-submit-button">
+                            Send Hire Enquiry
+                        </button>
+
+
+                    </form>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- JOIN THE CLUB -->
+
+        <section class="contact-join">
+
+            <h2>Interested in Joining Our Club?</h2>
+
+            <p>
+                Are you passionate about classic motorcycles?
+
+                Whether you own a classic bike or simply enjoy
+                learning about motorcycle history, we would
+                be pleased to hear from you.
+
+                Get in touch to find out more about membership,
+                club meetings and upcoming events.
+            </p>
+
+            <a href="about.html" class="contact-join-button">
+                Find Out About Us
+            </a>
+
+        </section>
+
+
+
+        <!-- WORK WITH US -->
+
+        <section class="contact-section">
+
+            <h2>Work or Volunteer With Us</h2>
+
+            <p>
+                We are always interested in hearing from people
+                who would like to get involved with the club.
+
+                If you have experience with classic motorcycles,
+                event organisation, photography or helping
+                at club events, contact us to find out more.
+            </p>
+
+
+            <div class="hiring-box">
+
+                <h3>Get Involved</h3>
+
+                <p>
+                    We welcome enquiries from people interested
+                    in volunteering, helping at events or
+                    discussing possible opportunities within
+                    the club.
+                </p>
+
+                <a href="#contact-name" class="contact-join-button">
+                    Make an Enquiry
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="center-footer">
+
+            <p>
+                Follow us on social media to keep up
+                with our latest news and activities.
+            </p>
+
+
+            <!-- Social Media -->
+
+            <div class="social-links">
+
+                <a href="https://www.facebook.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Facebook">
+
+                    <img src="photos/facebook.png" alt="Facebook">
+
+                </a>
+
+
+                <a href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Instagram">
+
+                    <img src="photos/instagram.png" alt="Instagram">
+
+                </a>
+
+
+                <a href="https://x.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="X">
+
+                    <img src="photos/x.png" alt="X">
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Copyright -->
+
+        <div class="copyright">
+
+            <p>
+                Copyright &copy; 2026-27 Cormac McKiver
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // MOBILE NAVIGATION MENU
+
+        function toggleMenu() {
+
+            const navbar = document.querySelector('.navbar');
+
+            const button = document.querySelector('.hamburger');
+
+            navbar.classList.toggle('active');
+
+            const isOpen = navbar.classList.contains('active');
+
+            button.setAttribute('aria-expanded', isOpen);
+
+        }
+
+
+        // CLOSE MENU WHEN A LINK IS CLICKED
+
+        document.querySelectorAll('.menu a').forEach(function(link) {
+
+            link.addEventListener('click', function() {
+
+                const navbar = document.querySelector('.navbar');
+
+                const button = document.querySelector('.hamburger');
+
+                navbar.classList.remove('active');
+
+                button.setAttribute('aria-expanded', 'false');
+
+            });
+
+        });
+
+
+        // CLOSE MENU WITH ESCAPE KEY
+
+        document.addEventListener('keydown', function(event) {
+
+            if (event.key === 'Escape') {
+
+                const navbar = document.querySelector('.navbar');
+
+                const button = document.querySelector('.hamburger');
+
+                navbar.classList.remove('active');
+
+                button.setAttribute('aria-expanded', 'false');
+
+            }
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>

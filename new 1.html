@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Testing website">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <title>Homepage</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="navbar">
+            <!-- Logo -->
+            <div class="logo">
+                <img src="photos/example.png" alt="Logo">
+            </div>
+
+            <!-- Navigation Menu -->
+            <div class="menu">
+                <a href="index.html">Home</a>
+                <a href="galleries.html">Galleries</a>
+                <a href="drone-gallery.html">Drone Gallery</a>
+                <a href="image-reports.html">Image Reports</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <!-- Hamburger Menu (for mobile) -->
+            <div class="hamburger" onclick="toggleMenu()">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Slideshow Section -->
+    <div class="slideshow-container">
+        <!-- Slide 1 -->
+        <div class="mySlides fade">
+            <img src="photos/example.png" style="width:100%" alt="Slide 1">
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="mySlides fade">
+            <img src="photos/example.png" style="width:100%" alt="Slide 2">
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="mySlides fade">
+            <img src="photos/example.png" style="width:100%" alt="Slide 3">
+        </div>
+
+        <!-- Dots Navigation -->
+        <div style="text-align:center">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </div>
+
+    <!-- Marquee -->
+    <marquee width="80%" direction="left" height="100px" style="align:center">
+        yes mate
+    </marquee>
+
+    <!-- Main Content Section -->
+    <main>
+        <div class="main">
+            <p align="center">
+                <img src="photos/example.png" alt="Image 1" style="width:380px;height:170px;">
+                <img src="photos/example.png" alt="Image 2" style="width:380px;height:170px;">
+            </p>
+        </div>
+    </main>
+
+    <!-- Sidebar Section -->
+    <aside class="aside-left">
+        <div class="aside-left">
+            <p align="center">
+                example
+            </p>
+        </div>
+    </aside>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="center-footer" align="center">
+            <p><b>example</b></p>
+            <h3>Social Media Links</h3>
+
+            <a href="https://www.facebook.com/">
+                <img src="photos/example.png" alt="Facebook" style="width:42px;height:42px;">
+            </a>
+
+            <a href="https://www.instagram.com/">
+                <img src="photos/example.png" alt="Instagram" style="width:42px;height:42px;">
+            </a>
+
+            <a href="https://x.com/?lang=en">
+                <img src="photos/example.png" alt="X" style="width:42px;height:42px;">
+            </a>
+        </div>
+
+        <div class="copyright">
+            <p align="center">Copyright &copy; 2026-27 Cormac McKiver</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Slideshow Functionality
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        function showSlides(n) {
+            let slides = document.getElementsByClassName("mySlides");
+            let dots = document.getElementsByClassName("dot");
+
+            // Hide all slides
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+
+            // Loop back to the first slide
+            slideIndex++;
+            if (slideIndex > slides.length) {
+                slideIndex = 1;
+            }
+
+            // Remove "active" class from all dots
+            for (let i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace(" active", "");
+            }
+
+            // Show current slide and set dot as active
+            slides[slideIndex - 1].style.display = "block";
+            dots[slideIndex - 1].className += " active";
+
+            // Change slide every 3.5 seconds
+            setTimeout(showSlides, 3500);
+        }
+
+        // Toggle Menu (for mobile)
+        function toggleMenu() {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('active');
+        }
+    </script>
+
+</body>
+
+</html>

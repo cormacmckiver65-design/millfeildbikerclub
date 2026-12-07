@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our photo gallery of events, rides and community activities.">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <title>Gallery | Our Website</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="navbar">
+            <!-- Navigation -->
+            <nav class="menu" id="navigation">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="new events.html">New Events</a>
+                <a href="services.html">Services</a>
+                <a href="merchandice.html">Merchandise</a>
+                <a href="contact Us.html">Contact Us</a>
+
+            </nav>
+
+            <!-- Mobile Hamburger -->
+            <button class="hamburger"
+                    onclick="toggleMenu()"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="navigation"
+                    type="button">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- GALLERY CONTENT -->
+
+    <main class="gallery-main">
+
+        <!-- Introduction -->
+
+        <section class="gallery-intro">
+
+            <h1>Our Gallery</h1>
+
+            <p>
+                Take a look through photographs of our events, rides and
+                community activities. Select a photo to view it full size.
+            </p>
+
+        </section>
+
+
+        <!-- Photo Gallery -->
+
+        <section class="gallery-section">
+
+            <h2>Photo Gallery</h2>
+
+            <p>Use the buttons below to filter the photos by category.</p>
+
+
+            <!-- Filter Buttons -->
+
+            <div class="gallery-filters" role="group" aria-label="Filter photos by category">
+
+                <button class="gallery-filter active" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="gallery-filter" type="button" data-filter="events" aria-pressed="false">Events</button>
+                <button class="gallery-filter" type="button" data-filter="rides" aria-pressed="false">Rides</button>
+                <button class="gallery-filter" type="button" data-filter="community" aria-pressed="false">Community</button>
+
+            </div>
+
+
+            <!-- Photo Grid -->
+            <!-- To add a photo, copy one <figure> block and change the
+                 image path, alt text, data-category, title and description. -->
+
+            <div class="gallery-grid">
+
+                <figure class="gallery-item" data-category="events">
+                    <button type="button" aria-label="View larger photo: Annual Meet">
+                        <img src="photos/group1.png" alt="Members gathered at the annual meet" loading="lazy">
+                    </button>
+                    <figcaption>
+                        <h3>Annual Meet</h3>
+                        <p>Members gathered for our biggest event of the year.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-category="rides">
+                    <button type="button" aria-label="View larger photo: Sunday Ride Out">
+                        <img src="photos/group2.png" alt="Group riding together on a country road" loading="lazy">
+                    </button>
+                    <figcaption>
+                        <h3>Sunday Ride Out</h3>
+                        <p>A relaxed group ride through the countryside.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-category="community">
+                    <button type="button" aria-label="View larger photo: Charity Day">
+                        <img src="photos/group3.png" alt="Volunteers at our charity day" loading="lazy">
+                    </button>
+                    <figcaption>
+                        <h3>Charity Day</h3>
+                        <p>Raising money for local causes together.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-category="events">
+                    <button type="button" aria-label="View larger photo: Summer Show">
+                        <img src="photos/bike4.png" alt="Bikes on display at the summer show" loading="lazy">
+                    </button>
+                    <figcaption>
+                        <h3>Summer Show</h3>
+                        <p>Bike on display.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-category="rides">
+                    <button type="button" aria-label="View larger photo: Coastal Tour">
+                        <img src="photos/coast.png" alt="Riders stopped at a coastal viewpoint" loading="lazy">
+                    </button>
+                    <figcaption>
+                        <h3>Coastal Tour</h3>
+                        <p>A weekend away exploring the coastline.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-category="community">
+                    <button type="button" aria-label="View larger photo: Club Social">
+                        <img src="photos/fundraiser.png" alt="Members chatting at a club social" loading="lazy">
+                    </button>
+                    <figcaption>
+                        <h3>Club Social</h3>
+                        <p>Good food, good company and plenty of stories.</p>
+                    </figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- Call To Action -->
+
+        <section class="gallery-join">
+
+            <h2>Want To Be In The Next Photo?</h2>
+
+            <p>
+                Come along to one of our upcoming events and become
+                part of the story.
+            </p>
+
+            <a href="new events.html" class="gallery-join-button">
+                View Latest Events &rarr;
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- LIGHTBOX -->
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged photo">
+
+        <button class="lightbox-close" type="button" aria-label="Close photo">&times;</button>
+        <button class="lightbox-prev" type="button" aria-label="Previous photo">&larr;</button>
+        <button class="lightbox-next" type="button" aria-label="Next photo">&rarr;</button>
+
+        <img src="" alt="" id="lightbox-image">
+
+        <div class="lightbox-caption">
+            <h3 id="lightbox-title"></h3>
+            <p id="lightbox-text"></p>
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="center-footer">
+
+            <h3>Example Website</h3>
+
+            <p>Follow us on social media to keep up with our latest news.</p>
+
+
+            <!-- Social Media Links -->
+
+ 
+
+                <a href="https://www.facebook.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Facebook">
+
+                    <img src="photos/facebook.png" alt="Facebook">
+
+                </a>
+
+
+                <a href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Instagram">
+
+                    <img src="photos/instagram.png" alt="Instagram">
+
+                </a>
+
+
+                <a href="https://x.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="X">
+
+                    <img src="photos/x.png" alt="X">
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Copyright -->
+
+        <div class="copyright">
+
+            <p>Copyright &copy; 2026-27 Cormac McKiver</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // MOBILE NAVIGATION MENU
+
+        function toggleMenu() {
+
+            const navbar = document.querySelector('.navbar');
+
+            const button = document.querySelector('.hamburger');
+
+            navbar.classList.toggle('active');
+
+            const isOpen = navbar.classList.contains('active');
+
+            button.setAttribute('aria-expanded', isOpen);
+
+        }
+
+
+        // CLOSE MENU WHEN A LINK IS CLICKED
+
+        document.querySelectorAll('.menu a').forEach(function(link) {
+
+            link.addEventListener('click', function() {
+
+                const navbar = document.querySelector('.navbar');
+
+                const button = document.querySelector('.hamburger');
+
+                navbar.classList.remove('active');
+
+                button.setAttribute('aria-expanded', 'false');
+
+            });
+
+        });
+
+
+        // GALLERY FILTER BUTTONS
+
+        const filterButtons = document.querySelectorAll('.gallery-filter');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterButtons.forEach(function(button) {
+
+            button.addEventListener('click', function() {
+
+                const filter = button.dataset.filter;
+
+                filterButtons.forEach(function(b) {
+                    b.classList.remove('active');
+                    b.setAttribute('aria-pressed', 'false');
+                });
+
+                button.classList.add('active');
+                button.setAttribute('aria-pressed', 'true');
+
+                galleryItems.forEach(function(item) {
+                    item.hidden = !(filter === 'all' || item.dataset.category === filter);
+                });
+
+            });
+
+        });
+
+
+        // LIGHTBOX
+
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.getElementById('lightbox-image');
+        const lightboxTitle = document.getElementById('lightbox-title');
+        const lightboxText = document.getElementById('lightbox-text');
+
+        let currentIndex = 0;
+        let lastFocused = null;
+
+        function visibleItems() {
+            return Array.from(galleryItems).filter(function(item) {
+                return !item.hidden;
+            });
+        }
+
+        function showPhoto(index) {
+
+            const items = visibleItems();
+
+            currentIndex = (index + items.length) % items.length;
+
+            const item = items[currentIndex];
+            const img = item.querySelector('img');
+
+            lightboxImage.src = img.src;
+            lightboxImage.alt = img.alt;
+            lightboxTitle.textContent = item.querySelector('h3').textContent;
+            lightboxText.textContent = item.querySelector('figcaption p').textContent;
+
+        }
+
+        function openLightbox(item) {
+
+            lastFocused = document.activeElement;
+
+            currentIndex = visibleItems().indexOf(item);
+
+            showPhoto(currentIndex);
+
+            lightbox.classList.add('open');
+
+            lightbox.querySelector('.lightbox-close').focus();
+
+        }
+
+        function closeLightbox() {
+
+            lightbox.classList.remove('open');
+
+            if (lastFocused) {
+                lastFocused.focus();
+            }
+
+        }
+
+        galleryItems.forEach(function(item) {
+
+            item.querySelector('button').addEventListener('click', function() {
+                openLightbox(item);
+            });
+
+        });
+
+        lightbox.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+
+        lightbox.querySelector('.lightbox-prev').addEventListener('click', function() {
+            showPhoto(currentIndex - 1);
+        });
+
+        lightbox.querySelector('.lightbox-next').addEventListener('click', function() {
+            showPhoto(currentIndex + 1);
+        });
+
+        // Click the dark background to close
+        lightbox.addEventListener('click', function(event) {
+            if (event.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+
+        // KEYBOARD: ESCAPE CLOSES MENU AND LIGHTBOX, ARROWS CHANGE PHOTO
+
+        document.addEventListener('keydown', function(event) {
+
+            if (event.key === 'Escape') {
+
+                const navbar = document.querySelector('.navbar');
+
+                const button = document.querySelector('.hamburger');
+
+                navbar.classList.remove('active');
+
+                button.setAttribute('aria-expanded', 'false');
+
+                if (lightbox.classList.contains('open')) {
+                    closeLightbox();
+                }
+
+            }
+
+            if (lightbox.classList.contains('open')) {
+
+                if (event.key === 'ArrowLeft') {
+                    showPhoto(currentIndex - 1);
+                }
+
+                if (event.key === 'ArrowRight') {
+                    showPhoto(currentIndex + 1);
+                }
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

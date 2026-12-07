@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to our website. Discover our latest events, services, merchandise and community activities.">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <title>Homepage | Our Website</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="navbar">
+
+            <!-- Navigation -->
+            <nav class="menu" id="navigation">
+
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="about.html">About</a>
+                <a href="new events.html">New Events</a>
+                <a href="services.html">Services</a>
+                <a href="merchandice.html">Merchandise</a>
+                <a href="contact Us.html">Contact Us</a>
+
+            </nav>
+
+            <!-- Mobile Hamburger -->
+            <button class="hamburger"
+                    onclick="toggleMenu()"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="navigation"
+                    type="button">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- GALLERY AND ORGANISATION LINKS -->
+
+    <section class="homepage-links">
+
+        <!-- Gallery Button -->
+
+        <a href="gallery.html" class="image-button">
+
+            <img src="photos/bike1.png"
+                 alt="View our photo gallery">
+
+            <div class="image-button-text">
+
+                <h2>Our Gallery</h2>
+
+                <p>Explore photographs of our events and activities.</p>
+
+                <span>View Gallery &rarr;</span>
+
+            </div>
+
+        </a>
+
+
+        <!-- Organisation Chart Button -->
+
+        <a href="organisation chart.html" class="image-button">
+
+            <img src="photos/orgchart-with-faces.png"
+                 alt="View our organisation chart">
+
+            <div class="image-button-text">
+
+                <h2>Organisation Chart</h2>
+
+                <p>Discover our organisation and the people behind it.</p>
+
+                <span>View Organisation Chart &rarr;</span>
+
+            </div>
+
+        </a>
+
+    </section>
+
+
+    <!-- MAIN PAGE LAYOUT -->
+
+    <div class="page-layout">
+
+        <!-- MAIN CONTENT -->
+
+        <main>
+
+            <div class="main">
+
+                <h1>Welcome to Our Website</h1>
+
+                <p class="welcome-text">
+                    Welcome to our website! Find out more about our
+                    latest events, services and merchandise.
+                    Explore our website to discover what we do
+                    and how you can get involved.
+                </p>
+
+
+                <!-- Main Images -->
+
+                <div class="main-images">
+
+                    <img src="photos/bike2.png"
+                         alt="Website activity image">
+
+                    <img src="photos/bike3.png"
+                         alt="Website community image">
+
+                </div>
+
+            </div>
+
+        </main>
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="aside-left">
+
+            <h2>Latest News</h2>
+
+            <p>
+                Keep up to date with our latest news,
+                announcements and upcoming events.
+            </p>
+
+            <hr>
+
+            <h3>Stay Updated</h3>
+
+            <p>
+                Visit our New Events page to find out
+                about upcoming activities and announcements.
+            </p>
+
+            <a href="new events.html" class="news-button">
+                View Latest Events &rarr;
+            </a>
+
+        </aside>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="center-footer">
+
+     
+
+            <p>Follow us on social media to keep up with our latest news.</p>
+
+
+            <!-- Social Media Links -->
+
+            <div class="social-links">
+
+                <a href="https://www.facebook.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Facebook">
+
+                    <img src="photos/facebook.png" alt="Facebook">
+
+                </a>
+
+
+                <a href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Instagram">
+
+                    <img src="photos/instagram.png" alt="Instagram">
+
+                </a>
+
+
+                <a href="https://x.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="X">
+
+                    <img src="photos/x.png" alt="X">
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Copyright -->
+
+        <div class="copyright">
+
+            <p>Copyright &copy; 2026-27 Cormac McKiver</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // MOBILE NAVIGATION MENU
+
+        function toggleMenu() {
+
+            const navbar = document.querySelector('.navbar');
+
+            const button = document.querySelector('.hamburger');
+
+            navbar.classList.toggle('active');
+
+            const isOpen = navbar.classList.contains('active');
+
+            button.setAttribute('aria-expanded', isOpen);
+
+        }
+
+
+        // CLOSE MENU WHEN A LINK IS CLICKED
+
+        document.querySelectorAll('.menu a').forEach(function(link) {
+
+            link.addEventListener('click', function() {
+
+                const navbar = document.querySelector('.navbar');
+
+                const button = document.querySelector('.hamburger');
+
+                navbar.classList.remove('active');
+
+                button.setAttribute('aria-expanded', 'false');
+
+            });
+
+        });
+
+
+        // CLOSE MENU WHEN ESCAPE IS PRESSED
+
+        document.addEventListener('keydown', function(event) {
+
+            if (event.key === 'Escape') {
+
+                const navbar = document.querySelector('.navbar');
+
+                const button = document.querySelector('.hamburger');
+
+                navbar.classList.remove('active');
+
+                button.setAttribute('aria-expanded', 'false');
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

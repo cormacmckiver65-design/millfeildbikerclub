@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Organisation chart| Millfield Biker Club</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+
+<header class="site-header">
+    <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="new events.html">New Events</a>
+        <a href="services.html">Services</a>
+        <a href="merchandice.html">Merchandise</a>
+        <a href="contact Us.html">Contact Us</a>
+    </nav>
+
+</header>
+
+
+<main class="organisation-main">
+
+    <section class="organisation-intro">
+        <h1>Club Organisation</h1>
+        <p>
+            Meet the team behind Millfield Biker Club. Our committee
+            helps organise club activities, support members and promote
+            classic motorcycle enthusiasm throughout Northern Ireland.
+        </p>
+    </section>
+
+    <section class="organisation-chart-section">
+        <h2>Our Committee Structure</h2>
+        <p class="organisation-description">
+            The organisation chart below shows the main roles involved
+            in running and supporting the club.
+        </p>
+
+        <div class="organisation-chart">
+
+            <!-- Club leadership -->
+            <div class="chart-level">
+                <div class="organisation-card main-role">
+                    <h3>Club Chairperson</h3>
+                    <p>Overall club leadership</p>
+                </div>
+            </div>
+
+            <div class="chart-connector"></div>
+
+            <!-- Secretary -->
+            <div class="chart-level">
+                <div class="organisation-card secretary-role">
+                    <h3>Club Secretary</h3>
+                    <p>Ken Dodd</p>
+                    <span>Club administration and communication</span>
+                </div>
+            </div>
+
+            <div class="chart-connector"></div>
+
+            <!-- Committee roles -->
+            <div class="chart-branches">
+                <div class="organisation-card">
+                    <h3>Treasurer</h3>
+                    <p>Committee Role</p>
+                    <span>Club finances and membership payments</span>
+                </div>
+
+                <div class="organisation-card">
+                    <h3>Events Coordinator</h3>
+                    <p>Committee Role</p>
+                    <span>Rallies, meetings and group rides</span>
+                </div>
+
+                <div class="organisation-card">
+                    <h3>Services Coordinator</h3>
+                    <p>Committee Role</p>
+                    <span>MOT servicing, maintenance and hire</span>
+                </div>
+
+                <div class="organisation-card">
+                    <h3>Merchandise Coordinator</h3>
+                    <p>Committee Role</p>
+                    <span>Club clothing and motorcycle memorabilia</span>
+                </div>
+            </div>
+
+            <div class="chart-connector"></div>
+
+            <!-- Members -->
+            <div class="chart-level">
+                <div class="organisation-card members-role">
+                    <h3>Club Members and Volunteers</h3>
+                    <p>
+                        Supporting events, sharing knowledge and
+                        promoting classic motorcycles.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="organisation-responsibilities">
+        <h2>How Our Team Helps</h2>
+
+        <div class="responsibilities-grid">
+
+            <div class="responsibility-card">
+                <h3>Club Management</h3>
+                <p>
+                    Helping guide the club, make decisions and ensure
+                    activities reflect the club's aims and values.
+                </p>
+            </div>
+
+            <div class="responsibility-card">
+                <h3>Events and Community</h3>
+                <p>
+                    Organising motorcycle events, group rides and
+                    activities that bring enthusiasts together.
+                </p>
+            </div>
+
+            <div class="responsibility-card">
+                <h3>Member Support</h3>
+                <p>
+                    Keeping members informed, welcoming new people
+                    and encouraging everyone to get involved.
+                </p>
+            </div>
+
+            <div class="responsibility-card">
+                <h3>Services and Merchandise</h3>
+                <p>
+                    Supporting the services and club merchandise
+                    available to members and the wider community.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="organisation-join">
+        <h2>Get Involved With Millfield Biker Club</h2>
+        <p>
+            Interested in joining the club or helping with events?
+            We are always happy to hear from motorcycle enthusiasts.
+        </p>
+        <a href="contact Us.html" class="organisation-button">
+            Contact the Club
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <p>Millfield Biker Club</p>
+    <p>Classic Motorcycle Enthusiasts Across Northern Ireland</p>
+    <p>&copy; 2026-27 Millfield Biker Club</p>
+</footer>
+
+<script>
+function toggleMenu() {
+    const navbar = document.querySelector(".navbar");
+    const button = document.querySelector(".menu-toggle");
+
+    navbar.classList.toggle("active");
+
+    if (button) {
+        button.setAttribute(
+            "aria-expanded",
+            navbar.classList.contains("active")
+        );
+    }
+}
+
+document.querySelectorAll(".navbar a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.querySelector(".navbar").classList.remove("active");
+    });
+});
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        document.querySelector(".navbar").classList.remove("active");
+    }
+});
+</script>
+
+</body>
+</html>
